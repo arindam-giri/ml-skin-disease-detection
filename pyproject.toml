@@ -1,0 +1,23 @@
+[project]
+name = "skin-disease-detection"
+version = "0.1.0"
+description = "Hands-on ML project for skin lesion classification using DERM12345"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=6.29",
+    "matplotlib>=3.9",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "pillow>=10.0",
+    "scikit-learn>=1.5",
+    "torch>=2.4",
+    "torchvision>=0.19",
+    "tqdm>=4.66",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/skin_disease"]
